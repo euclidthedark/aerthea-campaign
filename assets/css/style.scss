@@ -1,0 +1,159 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Dark ice cream palette
+$bg: #1a1420;          // dark chocolate-plum
+$surface: #251c2e;     // fudge
+$surface-alt: #2e2339;
+$border: #3d3049;
+$text: #f3e9dc;        // vanilla
+$muted: #b9a9c4;
+$strawberry: #ff8fb1;
+$mint: #8ff0c8;
+$blueberry: #9db4ff;
+$peach: #ffc89b;
+
+body {
+  background: $bg;
+  color: $text;
+}
+
+.page-header {
+  background-color: $blueberry;
+  background-image: linear-gradient(120deg, $strawberry, $blueberry);
+  color: $bg;
+
+  .project-name,
+  .project-tagline {
+    color: $bg;
+  }
+
+  .btn {
+    color: $bg;
+    background-color: rgba($bg, 0.15);
+    border-color: rgba($bg, 0.4);
+
+    &:hover {
+      background-color: rgba($bg, 0.3);
+    }
+  }
+}
+
+.main-content {
+  color: $text;
+
+  h1, h2, h3, h4, h5, h6 {
+    color: $strawberry;
+  }
+
+  h2 { color: $mint; }
+  h3 { color: $blueberry; }
+
+  a {
+    color: $mint;
+
+    &:hover { color: $strawberry; }
+  }
+
+  strong { color: $peach; }
+
+  // Bullets and numbering
+  ul, ol {
+    padding-left: 1.5rem;
+
+    li::marker { color: $strawberry; }
+  }
+
+  // GFM task lists
+  .task-list-item {
+    list-style: none;
+    margin-left: -1.25rem;
+
+    input[type="checkbox"] {
+      accent-color: $mint;
+      margin-right: 0.4rem;
+    }
+  }
+
+  // Tables
+  table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    color: $text;
+
+    th, td {
+      padding: 0.5rem 0.9rem;
+      border: 1px solid $border;
+    }
+
+    th {
+      background: $surface-alt;
+      color: $peach;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td { background: $surface; }
+  }
+
+  blockquote {
+    color: $muted;
+    background: $surface;
+    border-left: 0.3rem solid $strawberry;
+    padding: 0.1rem 1rem;
+    border-radius: 0 0.3rem 0.3rem 0;
+  }
+
+  code {
+    background: $surface;
+    color: $peach;
+    padding: 0.1em 0.35em;
+    border-radius: 0.25rem;
+  }
+
+  pre, .highlight pre {
+    background: $surface;
+    border: 1px solid $border;
+    color: $text;
+
+    code {
+      background: none;
+      color: inherit;
+      padding: 0;
+    }
+  }
+
+  // Rouge syntax highlighting (pastel on dark)
+  .highlight {
+    background: $surface;
+
+    .c, .c1, .cm, .cs { color: $muted; font-style: italic; }
+    .k, .kd, .kn, .kr, .kt { color: $strawberry; }
+    .s, .s1, .s2, .sb { color: $mint; }
+    .m, .mi, .mf, .mh { color: $peach; }
+    .nf, .nc, .nn { color: $blueberry; }
+    .o, .p { color: $text; }
+  }
+
+  hr {
+    background-color: $border;
+    border: 0;
+    height: 2px;
+  }
+
+  img { max-width: 100%; }
+
+  .site-footer {
+    border-top-color: $border;
+  }
+}
+
+.site-footer,
+.site-footer-owner,
+.site-footer-credits {
+  color: $muted;
+
+  a { color: $mint; }
+}

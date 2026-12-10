@@ -1,0 +1,27 @@
+title: Aerthae
+description: Lore, bestiary, and general campaign information for the world of Aerthae.
+theme: jekyll-theme-cayman
+
+# For a project page (https://<user>.github.io/aerthea) uncomment:
+# baseurl: /aerthea
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
