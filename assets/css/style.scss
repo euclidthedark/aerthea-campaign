@@ -30,14 +30,9 @@ body {
     color: $bg;
   }
 
+  // Hide the theme's "View on GitHub" button
   .btn {
-    color: $bg;
-    background-color: rgba($bg, 0.15);
-    border-color: rgba($bg, 0.4);
-
-    &:hover {
-      background-color: rgba($bg, 0.3);
-    }
+    display: none;
   }
 }
 
