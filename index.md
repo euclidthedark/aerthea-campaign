@@ -12,7 +12,7 @@ general campaign information for the world of Aerthae.
 
 - [Getting Started](#getting-started)
 - [Time](#time)
-- [Rolling For Interactions](#rolling-for-interactions)
+- [Rolling For Interaction](#rolling-for-interaction)
 
 ## Getting Started
 
